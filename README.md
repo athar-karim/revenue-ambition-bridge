@@ -36,6 +36,16 @@ Leadership's top-down target and the teams' bottom-up plan rarely agree, and the
 
 **Screens in the Demo:** Target Coverage · Exit Run Rates · New-Sales Scenarios · Long-Range Path · KPI Strip · Checks and Changes · Method
 
+## KPIs Covered
+
+| KPI | What It Measures |
+| --- | --- |
+| **Target Coverage by Stream** | Each stream's bottom-up plan against its target = FY26 × (1 + target growth). |
+| **Stretch Still to Find** | The gap between the bottom-up plan and the ambition for each stream, with its owner. |
+| **Exit Run Rates** | Monthly revenue at mid-year and year-end, actual and planned, corrected for renewals due and churn. |
+| **Revenue and Growth by Stream** | Revenue and growth for existing clients, new sales, and projects and one-time. |
+| **Revenue per Client, per Head and per Device** | Unit revenue measures in the KPI strip; incomplete years are annualised and marked. |
+
 ## How It Works
 
 ```text
